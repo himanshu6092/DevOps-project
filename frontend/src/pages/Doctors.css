@@ -1,0 +1,49 @@
+.doctors-page {
+  padding: 100px 80px 60px;
+  background: #f9fafb;
+  min-height: 100vh;
+}
+
+.doctors-header h1 {
+  font-size: 32px;
+  font-weight: 700;
+  color: #111827;
+  margin-bottom: 24px;
+}
+
+.doctors-filters {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 32px;
+  flex-wrap: wrap;
+}
+
+.doctors-filters input {
+  padding: 11px 16px;
+  border: 2px solid #e5e7eb;
+  border-radius: 8px;
+  font-size: 14px;
+  outline: none;
+  min-width: 180px;
+}
+
+.doctors-filters input:focus { border-color: #2563eb; }
+
+.doctors-filters button {
+  padding: 11px 24px;
+  background: #2563eb;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.doctors-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(340px, 1fr));
+  gap: 20px;
+}
+
+.no-results { color: #6b7280; font-size: 16px; }

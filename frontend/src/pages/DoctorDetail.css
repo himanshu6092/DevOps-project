@@ -1,0 +1,111 @@
+.doctor-detail {
+  padding: 100px 80px 60px;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.detail-card {
+  display: flex;
+  gap: 24px;
+  background: white;
+  border-radius: 16px;
+  padding: 32px;
+  box-shadow: 0 4px 16px rgba(0,0,0,0.08);
+  margin-bottom: 32px;
+}
+
+.detail-avatar {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  background: #2563eb;
+  color: white;
+  font-size: 32px;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.detail-info h1 { font-size: 24px; margin: 0 0 6px; }
+.detail-spec { color: #2563eb; font-weight: 600; margin-bottom: 8px; }
+.detail-info p { color: #6b7280; font-size: 14px; margin: 4px 0; }
+.detail-bio { color: #374151 !important; margin-top: 12px !important; line-height: 1.6; }
+
+.booking-section, .reviews-section {
+  background: white;
+  border-radius: 16px;
+  padding: 32px;
+  box-shadow: 0 4px 16px rgba(0,0,0,0.08);
+  margin-bottom: 24px;
+}
+
+.booking-section h2, .reviews-section h2 {
+  font-size: 20px;
+  margin-bottom: 20px;
+  color: #111827;
+}
+
+.slots-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(120px, 1fr));
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+.slot {
+  border: 2px solid #e5e7eb;
+  border-radius: 8px;
+  padding: 12px;
+  text-align: center;
+  cursor: pointer;
+  font-size: 13px;
+  color: #374151;
+  transition: all 0.15s;
+}
+
+.slot:hover { border-color: #2563eb; }
+.slot.selected { border-color: #2563eb; background: #eff6ff; color: #2563eb; }
+.slot p { margin: 2px 0; }
+
+.problem-input {
+  width: 100%;
+  padding: 12px;
+  border: 2px solid #e5e7eb;
+  border-radius: 8px;
+  font-size: 14px;
+  resize: vertical;
+  min-height: 80px;
+  margin-bottom: 16px;
+  outline: none;
+  box-sizing: border-box;
+}
+
+.book-btn {
+  background: #2563eb;
+  color: white;
+  border: none;
+  padding: 14px 32px;
+  border-radius: 8px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.no-slots { color: #6b7280; }
+
+.review-card {
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  padding: 16px;
+  margin-bottom: 12px;
+}
+
+.review-header {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 8px;
+}
+
+.review-name { font-weight: 600; color: #111827; }

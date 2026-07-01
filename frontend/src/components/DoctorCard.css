@@ -1,0 +1,47 @@
+.doctor-card {
+  background: white;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  padding: 20px;
+  display: flex;
+  gap: 16px;
+  cursor: pointer;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.doctor-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 24px rgba(0,0,0,0.1);
+}
+
+.doctor-avatar {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  background: #2563eb;
+  color: white;
+  font-size: 24px;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.doctor-info h3 { margin: 0 0 4px; font-size: 16px; color: #111827; }
+.doctor-spec { color: #2563eb; font-size: 13px; font-weight: 600; margin: 0 0 4px; }
+.doctor-city { color: #6b7280; font-size: 13px; margin: 0 0 2px; }
+.doctor-hospital { color: #6b7280; font-size: 13px; margin: 0 0 8px; }
+
+.doctor-meta {
+  display: flex;
+  gap: 12px;
+  font-size: 13px;
+  color: #6b7280;
+  margin-top: 8px;
+}
+
+.doctor-fee {
+  color: #059669;
+  font-weight: 600;
+}
